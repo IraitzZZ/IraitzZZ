@@ -2,7 +2,7 @@
 
 # Iraitz
 
-### Desarrollador de software · Creo software útil, claro y fiable
+[![Texto animado](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=2F81F7&center=true&vCenter=true&width=620&lines=Desarrollador+de+software;Construyo+software+claro+y+fiable;Aprendo%2C+itero+y+comparto)](https://github.com/IraitzZZ)
 
 [![GitHub](https://img.shields.io/badge/GitHub-IraitzZZ-181717?style=for-the-badge&logo=github)](https://github.com/IraitzZZ)
 
@@ -68,3 +68,4 @@ Elijo las herramientas según el problema, no para acumular nombres en una lista
 **Gracias por pasarte. Explora mis proyectos y no dudes en conversar sobre ellos.**
 
 </div>
+
